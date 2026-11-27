@@ -1,284 +1,272 @@
+```html
 <!DOCTYPE html>
-<!--
-  =====================================================================
-  🌐 O MEU SITE — modelo da aula do AMS
-  =====================================================================
-
-  Este arquivo é o seu site inteiro. Ele tem três partes:
-
-    1. O CSS (dentro de <style>): é a ROUPA do site.
-       Cores, letras, tamanhos, cantos arredondados.
-
-    2. O HTML (dentro de <body>): é o ESQUELETO do site.
-       Os títulos, os textos e as listas.
-
-    3. O ROBÔ (dentro de <script>, lá no fim): faz o site se
-       atualizar sozinho quando você muda alguma coisa, sem F5.
-       Não precisa mexer nele.
-
-  Este texto aqui é um COMENTÁRIO: um bilhete para você, que o
-  navegador não mostra na página. No HTML, o comentário começa com
-  os sinais "menor, exclamação, traço, traço" e termina com
-  "traço, traço, maior". No CSS, começa com /* e termina com */.
-
-  🔒 REGRA DE PRIVACIDADE (vale para todo mundo):
-     Este site é PÚBLICO: qualquer pessoa na internet pode ver.
-     Por isso, fale de um INTERESSE seu (hobby, jogo, time, banda...).
-     ✅ Pode: só o seu primeiro nome ou um apelido (e é opcional).
-     ❌ Não pode: foto do seu rosto (nem de colegas), nome da escola,
-        cidade, telefone, e-mail, endereço ou rede social.
-  =====================================================================
--->
 <html lang="pt-BR">
 <head>
-  <!-- "charset" faz os acentos e os emojis aparecerem certinho. -->
   <meta charset="utf-8">
-
-  <!-- Esta linha deixa o site bonito no celular (não precisa mexer). -->
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <!-- ✏️ TROQUE: o texto que aparece na aba do navegador. -->
-  <title>Youssef é uma fofa</title>
+  <title>Corinthians - A Arte de Perder</title>
 
   <style>
-    /*
-      ===============================================================
-      🎨 CSS = a ROUPA do site
-      ===============================================================
-      Cada bloco funciona assim:
-
-        quem { propriedade: valor; }
-
-      "quem" diz QUAL parte da página vai mudar (ex.: h1 = o título).
-      Dentro das chaves { } vão as mudanças, uma por linha,
-      sempre terminando com ponto e vírgula ;
-
-      Cores podem ser escritas em inglês (red, gold, white...)
-      ou com um código que começa com # (ex.: #ff7a59).
-      Procure "color picker" no Google para achar o código de qualquer cor.
-    */
-
-
-    /* ----- A PÁGINA INTEIRA (o fundo atrás de tudo) ----- */
     body {
-      /* ✏️ TROQUE: a cor de fundo da página.
-         Aqui é um degradê (uma cor virando outra) de cima para baixo.
-         Quer uma cor só? Apague a linha de baixo e escreva, por exemplo:
-         background: #1b1b3a;                                          */
-      background: linear-gradient(#1b1b3a, #4b2a6b);
-
-      /* ✏️ TROQUE: o tipo de letra do site todo.
-         Experimente: Verdana, Georgia, "Courier New", "Comic Sans MS",
-         "Trebuchet MS" ou Impact. Se o computador não tiver a primeira,
-         ele usa a próxima da lista.                                    */
-      font-family: "Trebuchet MS", Verdana, sans-serif;
-
-      /* Espaço entre a borda da tela e o cartão. */
+      background: linear-gradient(135deg, #050505, #292929, #650000);
+      font-family: "Arial Black", Impact, sans-serif;
       padding: 24px 16px;
-
-      /* Tira a margem que o navegador põe sozinho. */
       margin: 0;
-
-      /* Faz o fundo cobrir a tela toda, mesmo com pouco texto. */
       min-height: 100vh;
       box-sizing: border-box;
     }
 
-
-    /* ----- O CARTÃO (a caixa clara no meio, com o conteúdo) ----- */
     main {
-      /* ✏️ TROQUE: a cor do cartão. */
-      background: #fff8e7;
-
-      /* ✏️ TROQUE: a cor do texto. */
-      color: #2b2250;
-
-      /* Espaço entre a borda do cartão e o texto de dentro. */
+      background: #f2f2f2;
+      color: #181818;
       padding: 32px 24px;
-
-      /* ✏️ TROQUE: o quanto os cantos são arredondados.
-         0px = cantos retos · 40px = bem redondinho.                    */
-      border-radius: 24px;
-
-      /* Largura máxima do cartão. No celular ele encolhe sozinho. */
-      max-width: 640px;
-
-      /* "auto" nas laterais centraliza o cartão na tela. */
+      border-radius: 20px;
+      max-width: 680px;
       margin: 24px auto;
-
-      /* Espaço entre as linhas de texto (deixa mais fácil de ler). */
       line-height: 1.5;
+      box-shadow: 0 0 25px #ff000055;
     }
 
-
-    /* ----- O EMOJI GRANDE lá em cima ----- */
     .emoji {
-      /* ✏️ TROQUE: o tamanho do emoji. */
-      font-size: 80px;
+      font-size: 75px;
       text-align: center;
       margin: 0;
     }
 
-
-    /* ----- O TÍTULO PRINCIPAL (h1) ----- */
     h1 {
-      /* ✏️ TROQUE: a cor do título. */
-      color: #ff7a59;
-
-      /* ✏️ TROQUE: o tamanho do título. */
-      font-size: 40px;
-
-      /* center = no meio · left = à esquerda · right = à direita */
+      color: #c40000;
+      font-size: 42px;
       text-align: center;
       margin: 8px 0 16px;
-
-      /* Linhas mais juntinhas quando o título quebra (no celular). */
-      line-height: 1.2;
+      text-shadow: 2px 2px 3px #aaa;
     }
 
-
-    /* ----- OS PARÁGRAFOS (p) ----- */
     p {
-      /* ✏️ TROQUE: o tamanho das letras do texto. */
-      font-size: 20px;
+      font-family: Verdana, sans-serif;
+      font-size: 18px;
     }
 
-
-    /* ----- OS SUBTÍTULOS ("3 coisas que eu curto", "Quero aprender") ----- */
     .subtitulo {
-      /* ✏️ TROQUE: a cor dos subtítulos. */
-      color: #6b3fa0;
-      font-size: 24px;
-      font-weight: bold;
+      color: #a00000;
+      font-family: Impact, sans-serif;
+      font-size: 26px;
       margin: 32px 0 12px;
+      border-bottom: 3px solid #a00000;
+      padding-bottom: 5px;
     }
 
-
-    /* ----- A LISTA (ul) ----- */
     ul {
-      /* Tira as bolinhas da lista: os emojis já fazem esse papel. */
       list-style: none;
       padding: 0;
     }
 
-
-    /* ----- CADA ITEM DA LISTA (li) ----- */
     li {
-      /* ✏️ TROQUE: a cor da caixinha de cada item. */
-      background: #ffe3c2;
-
-      font-size: 20px;
-      padding: 12px 16px;
-      border-radius: 12px;
-
-      /* Espaço entre um item e outro. */
+      background: #dedede;
+      border-left: 5px solid #b00000;
+      font-family: Verdana, sans-serif;
+      font-size: 17px;
+      padding: 13px 16px;
+      border-radius: 8px;
       margin-bottom: 10px;
     }
 
-
-    /* ----- O RODAPÉ (a linha pequena no final) ----- */
-    .rodape {
-      font-size: 16px;
+    .placar {
+      background: #111;
+      color: white;
+      border: 3px solid #b90000;
+      border-radius: 15px;
+      padding: 20px;
       text-align: center;
-      opacity: 0.7;  /* deixa o texto um pouco mais clarinho */
-      margin-top: 32px;
+      margin: 25px 0;
+      animation: tremer 1.5s infinite;
+    }
+
+    .placar h2 {
+      color: #ff3333;
+      font-size: 24px;
+    }
+
+    .numero {
+      font-size: 55px;
+      color: #ff3030;
+      font-family: Impact, sans-serif;
+      animation: piscar 1s infinite alternate;
+    }
+
+    .times {
+      font-size: 17px;
+      color: white;
+    }
+
+    .bola {
+      font-size: 40px;
+      display: inline-block;
+      animation: chutar 2s infinite ease-in-out;
+    }
+
+    .mensagem {
+      color: #ff4444;
+      font-size: 20px;
+      font-weight: bold;
+      animation: aparecer 2s infinite alternate;
+    }
+
+    .destaque {
+      background: #222;
+      color: white;
+      padding: 18px;
+      border-radius: 12px;
+      margin-top: 20px;
+      text-align: center;
+      font-family: Verdana, sans-serif;
+    }
+
+    .destaque strong {
+      color: #ff3333;
+    }
+
+    .rodape {
+      font-size: 14px;
+      text-align: center;
+      opacity: 0.7;
+      margin-top: 35px;
+      font-family: Verdana, sans-serif;
+    }
+
+    @keyframes tremer {
+      0%, 100% { transform: rotate(0deg); }
+      25% { transform: rotate(1deg); }
+      75% { transform: rotate(-1deg); }
+    }
+
+    @keyframes piscar {
+      from { opacity: 1; }
+      to { opacity: 0.5; }
+    }
+
+    @keyframes chutar {
+      0% { transform: translateX(-65px) rotate(0deg); }
+      50% { transform: translateX(65px) rotate(360deg); }
+      100% { transform: translateX(-65px) rotate(720deg); }
+    }
+
+    @keyframes aparecer {
+      from { opacity: 0.4; }
+      to { opacity: 1; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+      }
     }
   </style>
 </head>
 
 <body>
-  <!--
-    =================================================================
-    🦴 HTML = o ESQUELETO do site
-    =================================================================
-    O HTML é feito de "etiquetas" (tags). Cada parte abre e fecha:
-
-      <p>   abre um parágrafo
-      </p>  fecha o parágrafo (repare na barra /)
-
-    O texto que você vê na página fica ENTRE a abertura e o fechamento.
-    Troque só o texto e tome cuidado para não apagar os < > nem a /.
-  -->
-
-  <!-- <main> é o cartão claro do meio. Tudo do site fica aqui dentro. -->
   <main>
 
-    <!-- ✏️ TROQUE: o emoji que combina com o seu interesse.
-         No Windows, aperte a tecla Windows + ponto (.) para abrir os emojis. -->
-    <p class="emoji">💩</p>
+    <p class="emoji">⚽💀</p>
 
-    <!-- ✏️ TROQUE: o título do seu site. <h1> é o título principal. -->
-    <h1>Corintians</h1>
+    <h1>CORINTHIANS</h1>
 
-    <!-- ✏️ TROQUE: uma ou duas frases contando sobre o seu interesse. -->
     <p>
-     Ama ser o menor de SP
+      Bem-vindo ao mundo do sofrimento! Um clube que transforma
+      cada partida em uma experiência inesquecível de decepção.
     </p>
 
-    <!-- ✏️ TROQUE: o subtítulo da lista. -->
-    <p class="subtitulo">Maiores feitos</p>
+    <p class="subtitulo">🏆 Maiores feitos</p>
 
-    <!-- <ul> é uma lista. Cada <li> é um item dela.
-         ✏️ TROQUE o texto de cada item. Quer mais um item?
-         Copie uma linha inteira de <li> até </li> e cole embaixo. -->
     <ul>
-      <li>ganhar do mirassol</li>
-      <li>ganhar 1 paulistão dps de mil anos</li>
-      <li>tem um arebe burro como torcedor</li>
+      <li>Ganhar do Mirassol e comemorar como se fosse uma final.</li>
+      <li>Ganhar um Paulistão depois de mil anos.</li>
+      <li>Ter um árabe burro como torcedor.</li>
+      <li>Transformar derrotas em tradição.</li>
     </ul>
 
-    <!-- ✏️ TROQUE: mais uma parte do site, com um subtítulo e um texto. -->
-    <p class="subtitulo">Sua Família</p>
-    <p>
-      PAI: Flamengo, São Paulo, Santos, Tolima, entre outros vários
-           Filho: Não tem
+    <p class="subtitulo">📉 Placar da tristeza</p>
 
- 
+    <div class="placar">
+      <h2>CAMPEONATO DA ZOEIRA</h2>
+
+      <p class="times">CORINTHIANS &nbsp; X &nbsp; ADVERSÁRIO</p>
+
+      <div class="numero">0 X 4</div>
+
+      <div class="bola">⚽</div>
+
+      <p class="mensagem">FIM DE JOGO! MAIS UMA DERROTA!</p>
+    </div>
+
+    <p class="subtitulo">📊 Estatísticas do sofrimento</p>
+
+    <ul>
+      <li>Confiança antes do jogo: 100%.</li>
+      <li>Confiança depois do jogo: 0%.</li>
+      <li>Torcedores passando raiva: incontáveis.</li>
+      <li>Desculpas depois da derrota: infinitas.</li>
+    </ul>
+
+    <p class="subtitulo">👨‍👦 Sua família</p>
+
+    <div class="destaque">
+      <p><strong>PAI:</strong> Flamengo, São Paulo, Santos, Cruzeiro, Tolima e vários outros.</p>
+      <p><strong>FILHO:</strong> Corinthians.</p>
+      <p>Uma família cheia de decepções futebolísticas!</p>
+    </div>
+
+    <p class="subtitulo">😭 A vida de um corintiano</p>
+
+    <ul>
+      <li>Segunda-feira: esperança.</li>
+      <li>Dia de jogo: ansiedade.</li>
+      <li>Depois do jogo: silêncio.</li>
+      <li>No dia seguinte: inventando desculpas.</li>
+    </ul>
+
+    <p class="subtitulo">⚫⚪ Conclusão</p>
+
+    <p>
+      Ser corintiano é acreditar que o próximo jogo será diferente,
+      mesmo sabendo que a história pode se repetir.
     </p>
 
-    <!-- ✏️ TROQUE: o seu PRIMEIRO NOME ou um apelido. Também pode apagar.
-         🔒 Nada de sobrenome, escola, cidade ou contato. -->
-    <p class="rodape">Feito com HTML e CSS por Astro ✨</p>
+    <p class="rodape">
+      Feito com HTML, CSS e muita zoeira 😂
+      <br>
+      Site criado por Astro ✨
+    </p>
 
   </main>
 
-  <!--
-    🤖 O ROBÔ QUE ATUALIZA SOZINHO (não precisa mexer nem apagar)
-
-    Isto é JavaScript, a terceira linguagem da web: ela dá COMPORTAMENTO
-    para a página. De 10 em 10 segundos, o robô pergunta para o GitHub
-    se o seu site mudou. Se mudou, ele recarrega a página sozinho.
-    Assim, depois do commit, é só esperar: não precisa apertar F5.
-
-    No laboratório o robô fica parado (lá o resultado já muda na hora).
-  -->
   <script>
-    // Aqui o robô guarda o seu site do jeito que ele está agora.
     let versaoGuardada = null;
 
-    // A tarefa do robô: buscar o site de novo e comparar.
     async function conferir() {
       try {
-        // Pede o site ao GitHub, sem usar a cópia velha do navegador.
-        const resposta = await fetch(location.pathname + '?robo=' + Date.now(), { cache: 'no-store' });
+        const resposta = await fetch(
+          location.pathname + '?robo=' + Date.now(),
+          { cache: 'no-store' }
+        );
+
         const versaoNova = await resposta.text();
 
         if (versaoGuardada === null) {
-          versaoGuardada = versaoNova;   // primeira vez: só guarda
+          versaoGuardada = versaoNova;
         } else if (versaoNova !== versaoGuardada) {
-          location.reload();             // mudou: recarrega a página
+          location.reload();
         }
       } catch (erro) {
-        // Sem internet agora? Tudo bem: tenta de novo daqui a pouco.
+        // Tenta novamente depois.
       }
     }
 
-    // Só liga o robô quando o site está no ar (endereço com http).
     if (location.protocol.startsWith('http')) {
       conferir();
-      setInterval(conferir, 10000);    // 10000 milissegundos = 10 segundos
+      setInterval(conferir, 10000);
     }
   </script>
 </body>
 </html>
-
+```
